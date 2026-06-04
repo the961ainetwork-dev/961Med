@@ -1,0 +1,94 @@
+{
+  "pages": {
+    "home": {
+      "heroTitle": "961Med: Quality care. Right now. Unbeatable flat rates.",
+      "heroSubtitle": "Book virtual doctor visits, prescription refills, therapy sessions, and urgent consults in minutes. No insurance needed, no hidden fees.",
+      "bannerAnnouncement": "🩺 Doctors: Set up your own 961Med Virtual Clinic in seconds and consult with patients on your terms! Host active waiting rooms and manage electronic prescriptions."
+    }
+  },
+  "stories": [
+    {
+      "id": "story-1",
+      "title": "Understanding Telehealth: When to Choose Virtual Care vs. In-Person Visits",
+      "content": "Virtual care is ideal for urgent non-emergencies, skin conditions, prescription renewals, mental health counseling, and general consultations. In-person emergency services are still necessary for severe trauma, chest pain, or breathing difficulties. At 961Med, we make virtual clinic setups instant so doctors can triage you in real-time.",
+      "category": "Health Guides",
+      "author": "961Med Editorial Team",
+      "updatedAt": "2026-05-30"
+    },
+    {
+      "id": "story-2",
+      "title": "Uncovering the Truth About Transparent Healthcare Pricing",
+      "content": "Why should a doctor visit require a surprise bill three months later? Sesame Care proved that transparent upfront market pricing benefits patients. At 961Med, we adopt this exact standard: doctors list their flat consult rates, you book immediately, and you never pay dynamic surcharge rates or mystery premiums.",
+      "category": "Insights",
+      "author": "Dr. Sarah Peterson, Chief of Staff",
+      "updatedAt": "2026-05-29"
+    },
+    {
+      "id": "story-3",
+      "title": "Managing High Blood Pressure via Digital Diagnostics",
+      "content": "Preventative primary care is our highest priority at 961Med. Routine check-ins with your digital clinic provider can help refine dosage adjustments, coordinate home blood pressure monitors, and establish heart-healthy eating habits quickly without a single physical waiting room queue.",
+      "category": "Chronic Conditions",
+      "author": "Dr. Ryan Peterson, MD",
+      "updatedAt": "2026-05-28"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-1",
+      "name": "Dr. Ryan Peterson, MD",
+      "specialty": "Primary Care",
+      "hospital": "961Med Virtual Clinic",
+      "rating": 4.9,
+      "reviews": 1284,
+      "price": 29,
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=80",
+      "bio": "Specializes in preventative medicine, chronic condition management (hypertension, diabetes), and acute primary concerns. Over 15 years of telemedicine experience.",
+      "availability": ["Today 10:00 AM", "Today 11:30 AM", "Tomorrow 2:00 PM"],
+      "isVirtual": true,
+      "clinicName": "Peterson Primary Clinic"
+    },
+    {
+      "id": "doc-2",
+      "name": "Dr. Layla Haddad, PharmD",
+      "specialty": "Prescription Refills",
+      "hospital": "961Med Apothecary Partners",
+      "rating": 4.8,
+      "reviews": 925,
+      "price": 24,
+      "image": "https://images.unsplash.com/photo-1594824813573-246434e3b96f?auto=format&fit=crop&w=300&q=80",
+      "bio": "Expert in pharmaceutical therapy management, drug interactions, and fast standard prescription renewals for non-controlled maintenance medicine.",
+      "availability": ["Instant Consult", "Today 12:00 PM", "Today 4:00 PM"],
+      "isVirtual": true,
+      "clinicName": "Apothecary Digital Pharmacy"
+    },
+    {
+      "id": "doc-3",
+      "name": "Dr. Michael Chen, MD",
+      "specialty": "Dermatology",
+      "hospital": "New York Derm Alliance",
+      "rating": 4.9,
+      "reviews": 182,
+      "price": 45,
+      "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=300&q=80",
+      "bio": "Board-certified dermatologist focusing on virtual skin assessments, acne protocols, eczema solutions, and rash evaluations for adult and pediatric care.",
+      "availability": ["Today 1:00 PM", "Tomorrow 9:00 AM"],
+      "isVirtual": true,
+      "clinicName": "Metropolitan Dermatology Spot"
+    },
+    {
+      "id": "doc-4",
+      "name": "Dr. Sarah Jenkins, PsyD",
+      "specialty": "Mental Health & Therapy",
+      "hospital": "MindScribe Telehealth",
+      "rating": 4.9,
+      "reviews": 460,
+      "price": 49,
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=300&q=80",
+      "bio": "Clinical psychologist specializing in cognitive behavioral therapy (CBT), anxiety relief strategies, life transitional stressors, and mindfulness exercises.",
+      "availability": ["Tomorrow 10:30 AM", "Tomorrow 1:00 PM"],
+      "isVirtual": true,
+      "clinicName": "Hope & Resilience Space"
+    }
+  ],
+  "appointments": []
+}

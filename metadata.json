@@ -1,0 +1,6 @@
+{
+  "name": "961Med",
+  "description": "961Med - Virtual Clinic and Telehealth Marketplace with integrated Clinical Health Library, live doctor onboarding, and dynamic page builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
